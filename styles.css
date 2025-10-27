@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0px; 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: white;
+    max-width: 700px;
+    border : 2px solid black;
+    box-shadow: 0 0 20px black;
+    padding-left: 12px;
+    padding-right: 12px;
+
+}
+main li{
+    color: steelblue;
+}
+
+header{
+    background: linear-gradient(to top, steelblue, white);
+    text-align: left;
+    border : 2px solid steelblue;
+    padding: 10px;
+}
+h1{
+    color :blue;
+    font-size: 36px;
+    font-family : sans-serif;
+    font-weight : bold;
+}
+h2{
+    color :black;
+    font-family : sans-serif;
+    font-weight : bold;
+    text-align: left;
+}
+#h2a {
+    color: steelblue;
+    font-style: italic;
+    text-align: left;
+}
+#h2z {
+   
+}
+#h2c{
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+#h2r {
+    padding-left: 1px;;
+    padding-top: 1em;
+    padding-bottom: 0.5em;
+    
+}
+h3{
+    color :maroon;
+    font-family : sans-serif;
+    font-weight : bold;
+}
+#h3a{
+    padding-top: 1em;
+}
+#h3b{
+    padding-top: 1em;
+}
+#h3c{
+    padding-top: 1em;
+}
+p{
+    color :black;
+    font-family : sans-serif;
+    margin-top: 0;
+    margin-bottom: 5;
+}
+#p1{
+    padding-bottom: 1em;
+}
+aside{
+    border: 2px solid steelblue;
+    border-radius: 10px 20px;
+    text-align: center -80px;
+    padding-top: 1em;
+    padding-bottom: 3em;
+    border-width: 4px;
+    padding-left: 2em;
+    padding-right: 12em;
+    margin-left: 12px;
+    margin-right: 12px;
+   
+}
+
+ul li a:link{
+    color: steelblue;
+}
+}
+footer{
+    font-size: small;
+    text-align: center;
+    background-color: steelblue;
+    margin-top: 1em;
+}
+footer p{
+    color: white;
+}
+#pf{
+    color :white;
+    font-family : sans-serif;
+    font-weight : bold;
+}
+#img1{
+    float: left;
+    width: 120px;
+    margin-left: 10px;
+
+}     
+a:link{
+    color: maroon;
+}
+a:hover{
+    color: maroon;
+}
+a:focus{
+    color: maroon;
+}
+.link-style{
+    color  : maroon;
+}
+ .link-style:hover{
+    color  : steelblue;
+ }
+ .link-style:focus{
+    color  : steelblue;
+ }
+
